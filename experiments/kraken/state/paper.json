@@ -282825,40 +282825,6 @@
       "time": "2026-11-12T20:27:10.580320+00:00"
     },
     {
-      "id": 27657,
-      "kind": "FUNDING_UNAVAILABLE",
-      "payload": {
-        "error_type": "ValueError"
-      },
-      "symbol": "",
-      "time": "2026-11-26T11:29:00.495282+00:00"
-    },
-    {
-      "id": 27658,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 1260.7729122600333,
-          "channel_high": 64532.0,
-          "channel_low": 57216.0,
-          "ema20": 60067.71977298911,
-          "ema50": 61423.90060562797,
-          "previous_channel_high": 64532.0,
-          "previous_channel_low": 57216.0,
-          "previous_price": 60708.0,
-          "price": 60458.0,
-          "rsi": 51.35942064972504,
-          "volume_ratio": 0.2644739522909772
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1795679999999
-      },
-      "symbol": "BTCUSD",
-      "time": "2026-11-26T11:29:02.099202+00:00"
-    },
-    {
       "id": 27659,
       "kind": "DECISION",
       "payload": {
@@ -288403,6 +288369,24 @@
       },
       "symbol": "",
       "time": "2026-12-19T20:19:48.111801+00:00"
+    },
+    {
+      "id": 28017,
+      "kind": "FUNDING_UNAVAILABLE",
+      "payload": {
+        "error_type": "ValueError"
+      },
+      "symbol": "",
+      "time": "2026-12-19T23:11:09.878458+00:00"
+    },
+    {
+      "id": 28019,
+      "kind": "CYCLE_ERROR",
+      "payload": {
+        "error_type": "RuntimeError"
+      },
+      "symbol": "",
+      "time": "2026-12-19T23:11:11.496912+00:00"
     }
   ],
   "experiment": "kraken-slow-breakout-4h-v1",
