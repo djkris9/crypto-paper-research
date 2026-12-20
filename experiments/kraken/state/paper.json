@@ -282825,56 +282825,6 @@
       "time": "2026-11-12T20:27:10.580320+00:00"
     },
     {
-      "id": 27689,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 38.28853497716029,
-          "channel_high": 1752.9,
-          "channel_low": 1606.5,
-          "ema20": 1689.94442563187,
-          "ema50": 1715.6370372013494,
-          "previous_channel_high": 1752.9,
-          "previous_channel_low": 1606.5,
-          "previous_price": 1669.3,
-          "price": 1660.7,
-          "rsi": 42.274834046922614,
-          "volume_ratio": 0.9553631306121105
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1795823999999
-      },
-      "symbol": "ETHUSD",
-      "time": "2026-11-28T02:47:36.132507+00:00"
-    },
-    {
-      "id": 27690,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 1.645092175607415,
-          "channel_high": 73.85,
-          "channel_low": 65.76,
-          "ema20": 71.30316489033555,
-          "ema50": 71.6203978797957,
-          "previous_channel_high": 73.85,
-          "previous_channel_low": 65.76,
-          "previous_price": 72.01,
-          "price": 71.62,
-          "rsi": 52.60879227260955,
-          "volume_ratio": 0.43174616820572753
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1795823999999
-      },
-      "symbol": "SOLUSD",
-      "time": "2026-11-28T02:47:36.132719+00:00"
-    },
-    {
       "id": 27692,
       "kind": "CYCLE_ERROR",
       "payload": {
@@ -288387,6 +288337,24 @@
       },
       "symbol": "",
       "time": "2026-12-20T20:47:19.642777+00:00"
+    },
+    {
+      "id": 28050,
+      "kind": "FUNDING_UNAVAILABLE",
+      "payload": {
+        "error_type": "ValueError"
+      },
+      "symbol": "",
+      "time": "2026-12-20T23:55:44.070601+00:00"
+    },
+    {
+      "id": 28052,
+      "kind": "CYCLE_ERROR",
+      "payload": {
+        "error_type": "RuntimeError"
+      },
+      "symbol": "",
+      "time": "2026-12-20T23:55:45.450681+00:00"
     }
   ],
   "experiment": "kraken-slow-breakout-4h-v1",
