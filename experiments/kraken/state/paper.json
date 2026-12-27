@@ -282825,99 +282825,6 @@
       "time": "2026-11-12T20:27:10.580320+00:00"
     },
     {
-      "id": 27848,
-      "kind": "CYCLE_ERROR",
-      "payload": {
-        "error_type": "RuntimeError"
-      },
-      "symbol": "",
-      "time": "2026-12-08T23:40:25.594483+00:00"
-    },
-    {
-      "id": 27849,
-      "kind": "FUNDING_UNAVAILABLE",
-      "payload": {
-        "error_type": "ValueError"
-      },
-      "symbol": "",
-      "time": "2026-12-09T07:56:28.172512+00:00"
-    },
-    {
-      "id": 27850,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 1562.3557523237234,
-          "channel_high": 48735.0,
-          "channel_low": 41949.0,
-          "ema20": 47405.67930739983,
-          "ema50": 50271.144552204714,
-          "previous_channel_high": 48735.0,
-          "previous_channel_low": 40777.0,
-          "previous_price": 47286.0,
-          "price": 47410.0,
-          "rsi": 47.025186016713775,
-          "volume_ratio": 0.4163590951646241
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1796788799999
-      },
-      "symbol": "BTCUSD",
-      "time": "2026-12-09T07:56:29.791116+00:00"
-    },
-    {
-      "id": 27851,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 44.26029540124323,
-          "channel_high": 1517.8,
-          "channel_low": 1270.4,
-          "ema20": 1444.4789588446372,
-          "ema50": 1501.9255908186178,
-          "previous_channel_high": 1517.8,
-          "previous_channel_low": 1241.9,
-          "previous_price": 1428.1,
-          "price": 1421.3,
-          "rsi": 43.62860171341956,
-          "volume_ratio": 0.5066865842761634
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1796788799999
-      },
-      "symbol": "ETHUSD",
-      "time": "2026-12-09T07:56:29.791581+00:00"
-    },
-    {
-      "id": 27852,
-      "kind": "DECISION",
-      "payload": {
-        "experiment": "kraken-slow-breakout-4h-v1",
-        "features": {
-          "atr": 1.9051770709974851,
-          "channel_high": 62.96,
-          "channel_low": 53.73,
-          "ema20": 60.364131823429716,
-          "ema50": 63.204502602830125,
-          "previous_channel_high": 62.96,
-          "previous_channel_low": 52.98,
-          "previous_price": 59.67,
-          "price": 59.55,
-          "rsi": 43.97502066297237,
-          "volume_ratio": 0.7059012954865087
-        },
-        "reason": "setup older than five minutes; wait for next close",
-        "side": "NO_TRADE",
-        "signal_close_ms": 1796788799999
-      },
-      "symbol": "SOLUSD",
-      "time": "2026-12-09T07:56:29.791961+00:00"
-    },
-    {
       "id": 27854,
       "kind": "CYCLE_ERROR",
       "payload": {
@@ -288355,6 +288262,99 @@
       },
       "symbol": "",
       "time": "2026-12-27T02:29:17.337454+00:00"
+    },
+    {
+      "id": 28209,
+      "kind": "FUNDING_UNAVAILABLE",
+      "payload": {
+        "error_type": "ValueError"
+      },
+      "symbol": "",
+      "time": "2026-12-27T09:14:48.008320+00:00"
+    },
+    {
+      "id": 28210,
+      "kind": "DECISION",
+      "payload": {
+        "experiment": "kraken-slow-breakout-4h-v1",
+        "features": {
+          "atr": 828.4347937686919,
+          "channel_high": 50672.0,
+          "channel_low": 46790.0,
+          "ema20": 48901.01938759245,
+          "ema50": 47891.726177880795,
+          "previous_channel_high": 50672.0,
+          "previous_channel_low": 46585.0,
+          "previous_price": 49254.0,
+          "price": 49564.0,
+          "rsi": 59.77745349519075,
+          "volume_ratio": 0.5022702282897606
+        },
+        "reason": "setup older than five minutes; wait for next close",
+        "side": "NO_TRADE",
+        "signal_close_ms": 1798358399999
+      },
+      "symbol": "BTCUSD",
+      "time": "2026-12-27T09:14:49.808180+00:00"
+    },
+    {
+      "id": 28211,
+      "kind": "DECISION",
+      "payload": {
+        "experiment": "kraken-slow-breakout-4h-v1",
+        "features": {
+          "atr": 27.75085765603785,
+          "channel_high": 1624.9,
+          "channel_low": 1510.8,
+          "ema20": 1565.6282987654638,
+          "ema50": 1536.4862615809457,
+          "previous_channel_high": 1624.9,
+          "previous_channel_low": 1495.9,
+          "previous_price": 1578.3,
+          "price": 1589.8,
+          "rsi": 59.17153230798185,
+          "volume_ratio": 0.2957787647393009
+        },
+        "reason": "setup older than five minutes; wait for next close",
+        "side": "NO_TRADE",
+        "signal_close_ms": 1798358399999
+      },
+      "symbol": "ETHUSD",
+      "time": "2026-12-27T09:14:49.808606+00:00"
+    },
+    {
+      "id": 28212,
+      "kind": "DECISION",
+      "payload": {
+        "experiment": "kraken-slow-breakout-4h-v1",
+        "features": {
+          "atr": 1.033714506296895,
+          "channel_high": 62.66,
+          "channel_low": 58.57,
+          "ema20": 60.153441913911486,
+          "ema50": 59.51917175464224,
+          "previous_channel_high": 62.66,
+          "previous_channel_low": 58.42,
+          "previous_price": 59.78,
+          "price": 60.22,
+          "rsi": 51.6609294616599,
+          "volume_ratio": 1.0070712456045037
+        },
+        "reason": "setup older than five minutes; wait for next close",
+        "side": "NO_TRADE",
+        "signal_close_ms": 1798358399999
+      },
+      "symbol": "SOLUSD",
+      "time": "2026-12-27T09:14:49.808905+00:00"
+    },
+    {
+      "id": 28214,
+      "kind": "CYCLE_ERROR",
+      "payload": {
+        "error_type": "RuntimeError"
+      },
+      "symbol": "",
+      "time": "2026-12-27T09:14:49.809332+00:00"
     }
   ],
   "experiment": "kraken-slow-breakout-4h-v1",
@@ -298797,9 +298797,9 @@
     "daily_equity:2026-12-27": 10240.870212065807,
     "equity_peak": 10240.870212065807,
     "experiment": "kraken-slow-breakout-4h-v1",
-    "last_slow_bar:BTCUSD": 1798329599999,
-    "last_slow_bar:ETHUSD": 1798329599999,
-    "last_slow_bar:SOLUSD": 1798329599999,
+    "last_slow_bar:BTCUSD": 1798358399999,
+    "last_slow_bar:ETHUSD": 1798358399999,
+    "last_slow_bar:SOLUSD": 1798358399999,
     "mode": "paper",
     "paper_cash": 10240.870212065807,
     "paper_funding_pending": [
